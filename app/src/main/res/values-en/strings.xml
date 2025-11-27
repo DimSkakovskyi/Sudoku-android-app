@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sudoku</string>
+    <string name="button_new_game">New game</string>
+    <string name="button_check">Check</string>
+    <string name="button_show_solution">Show solution</string>
+    <string name="message_correct">Congratulations! The solution is correct.</string>
+    <string name="message_incorrect">There are mistakes. Please try again.</string>
+    <string name="message_solution_filled">Solution filled in.</string>
+</resources>

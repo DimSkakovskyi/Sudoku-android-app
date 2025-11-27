@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Судоку</string>
+    <string name="button_new_game">Нова гра</string>
+    <string name="button_check">Перевірити</string>
+    <string name="message_correct">Вітаємо! Розв\'язок правильний.</string>
+    <string name="button_show_solution">Показати розв’язок</string>
+    <string name="message_incorrect">Є помилки в розв\'язку. Спробуйте ще раз.</string>
+    <string name="message_solution_filled">Розв\'язок заповнений</string>
+</resources>
